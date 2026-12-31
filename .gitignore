@@ -1,0 +1,10 @@
+/.local/
+/reports/
+/validation/
+/target/
+/font-cache/
+/.idea/
+*.iml
+.DS_Store
+*.orig
+*.rej
